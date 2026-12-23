@@ -1,5 +1,5 @@
 <p align="center">
-My true form
+photographical evidence of my true form
 <p align="center">
   <img src="https://files.catbox.moe/k93x3a.jpg" width="500">
 </p>   
